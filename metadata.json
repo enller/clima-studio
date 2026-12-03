@@ -1,0 +1,6 @@
+{
+  "name": "Clima Studio",
+  "description": "Aplicación web móvil meteorológica en español con datos en tiempo real, buscador de ciudades, indicadores prácticos automáticos, asistente con IA y ciudades guardadas.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
